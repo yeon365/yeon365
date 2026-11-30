@@ -8,7 +8,9 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&width=520&lines=Hi!+I'm+Suyeon+Park+%F0%9F%91%8B;AI+Security+Researcher+%26+CTF+Player;Tracing+System+Artifacts+%26+Verifying+AI+Integrity)](https://git.io/typing-svg)
 
 안녕하세요. **AI 보안과 시스템·디지털 포렌식을 탐구하는 박수연입니다.**  
-리버스 엔지니어링과 바이너리 분석을 기반으로, 생성형 AI 미디어 진위 판별(AIGC Detection) 및 모델 보안 연구를 수행하고 있습니다. 🔍
+리버싱과 디지털 포렌식을 기반으로 시스템의 동작 원리와 흔적을 추적하며, **생성형 AI 미디어 진위 판별(AIGC Detection) 및 모델 보안 연구**를 수행하고 있습니다.🔍
+
+이 공간에는 학습한 보안 기법과 CTF 문제 풀이·출제 기록, 논문 리뷰, 그리고 직접 설계·구현한 개발 결과물을 기록합니다.💻
 
 ----
 
