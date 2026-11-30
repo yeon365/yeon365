@@ -90,8 +90,4 @@
 
 ### 📊 Productive Time & 3D Contributions
 
-<a href="https://gist.github.com/yeon365/8ce3e081f5bde197dee8bf6f3bf1df3a">
-  <img src="https://github-readme-stats.vercel.app/api/gist?id=8ce3e081f5bde197dee8bf6f3bf1df3a&theme=tokyonight&hide_border=true" alt="Productive Box" />
-</a>
-
 ![](./profile-3d-contrib/profile-night-rainbow.svg)
