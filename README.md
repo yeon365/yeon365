@@ -1,7 +1,10 @@
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> Nice ways to reach me
-[![GitHub Blog](https://img.shields.io/badge/GitHub%20Blog-A78BFA?style=flat-square&logo=githubpages&logoColor=white)](https://yeon365.github.io/)
-<a href="https://velog.io/@swyk3650/posts" target="_blank"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=Velog&logoColor=white"/></a>
-<a href="mailto:swyk3650@gmail.com" target="_blank"><img src="https://img.shields.io/badge/swyk3650@gmail.com-EA4335?style=flat-square&logo=Gmail&logoColor=white"/></a>
+
+<p align="left">
+  <a href="https://yeon365.github.io/" target="_blank"><img src="https://img.shields.io/badge/GitHub%20Blog-A78BFA?style=flat-square&logo=githubpages&logoColor=white"/></a>
+  <a href="https://velog.io/@swyk3650/posts" target="_blank"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=Velog&logoColor=white"/></a>
+  <a href="mailto:swyk3650@gmail.com" target="_blank"><img src="https://img.shields.io/badge/swyk3650@gmail.com-EA4335?style=flat-square&logo=Gmail&logoColor=white"/></a>
+</p>
 
 ----
 
