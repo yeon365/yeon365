@@ -5,7 +5,7 @@
 
 ----
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&width=520&lines=Hi!+I'm+Suyeon+Park+%F0%9F%91%8B;AI+Security+Researcher+%26+CTF+Player;Tracing+System+Artifacts+%26+Verifying+AI+Integrity)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&width=540&lines=Hi!+I'm+Suyeon+Park+%F0%9F%91%8B;AI+Security+Researcher;Reverse+Engineering+%26+Digital+Forensics;Tracing+System+Artifacts+%26+Verifying+AI+Integrity)](https://git.io/typing-svg)
 
 안녕하세요. **AI 보안과 시스템·디지털 포렌식을 탐구하는 박수연입니다.**  
 리버싱과 디지털 포렌식을 기반으로 시스템의 동작 원리와 흔적을 추적하며, **생성형 AI 미디어 진위 판별(AIGC Detection) 및 모델 보안 연구**를 수행하고 있습니다.🔍
@@ -85,3 +85,13 @@
     <td>정보보안 동아리 소개, 활동 아카이브 및 멤버 소통을 위한 공식 웹 사이트 개발 (<code>IntelliJ IDEA</code>, <code>Web</code>)</td>
   </tr>
 </table>
+
+----
+
+### 📊 Productive Time & 3D Contributions
+
+<a href="https://gist.github.com/yeon365/<GIST_ID>">
+  <img src="https://github-readme-stats.vercel.app/api/gist?id=<6ec6ccab502789aaf1e75db9a7cfa9bc>&theme=tokyonight&hide_border=true" alt="Productive Box" />
+</a>
+
+![](./profile-3d-contrib/profile-night-rainbow.svg)
